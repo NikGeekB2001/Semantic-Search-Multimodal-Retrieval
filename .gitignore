@@ -1,0 +1,66 @@
+# Виртуальная среда
+venv/
+env/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Каталоги данных Milvus
+volumes/
+
+# Временные файлы
+*.tmp
+*.temp
+temp/
+.tmp/
+
+# Логи
+*.log
+
+# Файлы среды
+.env
+.env.local
+.env.*.local
+
+# Streamlit
+.streamlit/
+
+# Кэш Streamlit
+.streamlit/cache/
+
+# Каталог с датасетом (если большой)
+dataset/mtsair/images/
+
+# Временные файлы поиска
+temp_search_image.jpg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Документация (кроме основных файлов)
+CLIP_VERSION.md
+PROJECT_ARCHITECTURE.md
+DETAILED_ARCHITECTURE.md
+architecture_diagrams.mmd
+
+# Файлы для переноса данных
+migrate_from_postgres_to_milvus.py
+config_example.yaml
